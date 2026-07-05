@@ -76,5 +76,5 @@ if __name__ == "__main__":
         "of $600, including flights, a place to stay, and a few things to do."
     )
     result = run(request)
-    print("\n=== FINAL ITINERARY ===\n")
+    print("\nFINAL ITINERARY\n")
     print(result)
